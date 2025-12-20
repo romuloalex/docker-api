@@ -23,6 +23,7 @@ services:
       POSTGRES_DB: api
     volumes:
       - database:/var/lib/postgresql/data
-  volumes:
-    database:
+
+volumes:
+  sdatabase:
     
