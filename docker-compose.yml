@@ -25,5 +25,4 @@ services:
       - database:/var/lib/postgresql/data
 
 volumes:
-  sdatabase:
-    
+  database:
